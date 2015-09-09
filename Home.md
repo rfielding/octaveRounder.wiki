@@ -1,6 +1,6 @@
 #octaveRounder Discussion and Feedback
 
-I have a few more MIDI shields arriving soon.  I have so far avoided dependencies on modifying the hardware (ie: adding buttons or switches).  But I would definitely like to hear from anybody trying this out.  A few things that might be necessary ultimately:
+I have a few more MIDI shields arriving soon.  I have so far avoided dependencies on modifying the hardware (ie: adding buttons or switches, relying on the keyboard octave switch to move features out of the way).  But I would definitely like to hear from anybody trying this out.  A few things that might be necessary ultimately:
 
 - Physical Oct Up/Down switches in the pedal
 - Toggle Oct rounding on/off
